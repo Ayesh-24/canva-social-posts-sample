@@ -1,7 +1,7 @@
 # Canva Social Media Posts — Sample Set Summary
 
 **Sample work — created as a portfolio sample, not client work**
-Author: Ayesha Madni — BS IT
+Author: Ayesha Madni
 Related gig: I will design Canva Instagram posts and social media posts for your brand
 https://www.fiverr.com/ashu1239/design-professional-social-media-posts-and-canva-graphics-for-your-brand
 
@@ -38,4 +38,4 @@ Source files (actual, on disk):
 In the gig, posts like these are made in Canva with the buyer's own brand colours, logo, text, and images. These two files are style samples only.
 
 *Sample work — created as a portfolio sample, not client work.*
-*Author: Ayesha Madni — BS IT*
+*Author: Ayesha Madni*

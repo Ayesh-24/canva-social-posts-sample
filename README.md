@@ -1,7 +1,7 @@
 # Canva Social Media Posts — Sample Set
 
 **Sample work — created as a portfolio sample, not client work**
-Author: Ayesha Madni — BS IT
+Author: Ayesha Madni
 
 Two sample social media posts in a consistent dark-teal + mint-green tech style, made to demonstrate design style for social media / Canva design work. These are style samples only — not work done for a real client or brand.
 
@@ -36,4 +36,4 @@ https://www.fiverr.com/ashu1239/design-professional-social-media-posts-and-canva
 Fiverr profile: https://www.fiverr.com/ashu1239
 
 *Sample work — created as a portfolio sample, not client work. No client, review, or earnings claims are made.*
-*Author: Ayesha Madni — BS IT*
+*Author: Ayesha Madni*
